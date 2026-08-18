@@ -28,7 +28,4 @@ dynamic programming.
 6 Implementation of chain matrix 
 multiplication using dynamic programming. 
         
- 
-7 Implementation of making a change problem 
-using dynamic programming. 
-  
+
